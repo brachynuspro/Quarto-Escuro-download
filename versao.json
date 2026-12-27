@@ -1,12 +1,12 @@
 {
- "versao": "0.13.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.13.0.apk",
- "bytes": 65188406,
- "sha256": "52d256115577318d9cc6df93bc27a43cafd4ac074cb132b291974ea355c672ef",
+ "versao": "0.14.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.14.0.apk",
+ "bytes": 69629321,
+ "sha256": "fd5eee6dd3ddcd0001402968819362a273e8cb9aafa8a2631e989cdc4f8a5571",
  "novidades": [
-  "Arte nova no jogo inteiro: casa, rua, Centro, lojas e personagens redesenhados",
-  "Capa do menu e ícone novos, com a janela do Téo à noite",
-  "Retratos novos nas conversas e peças novas nas lojas",
-  "Aplicativo menor para baixar"
+  "Téo anda e corre de corpo inteiro, vira a cabeça e tem costas de verdade",
+  "As pessoas mexem a boca nas conversas, com rostos novos",
+  "Porta, TV, rádio e teclado consertados, e 20 móveis novos na loja",
+  "Rua com Kombi, ipê e palmeira; montar o PC e as logos com desenho novo"
  ]
 }
