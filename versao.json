@@ -1,11 +1,13 @@
 {
- "versao": "0.7.2",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.7.2.apk",
- "bytes": 68677717,
- "sha256": "698a0efa0ffc00daa887344150e4a435bb7aca4b4cb50f64fbe1e780a872dd1e",
+ "versao": "0.8.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.8.0.apk",
+ "bytes": 76655803,
+ "sha256": "368cbd4ada17aea7287daf45797ed1a8442056e292e3355f7f8656b649841824",
  "novidades": [
-  "Efeitos sonoros mais altos e mais de 30 sons novos: passos, celular, loja, objetos e o fundo de cada lugar",
-  "Símbolo no botão quando sai versão nova",
-  "O celular do Téo avisa da atualização e leva até ela"
+  "Sete roupas para o Téo, com troca na aba Roupas",
+  "Loja da internet: melhore o processador, a memória, o HD, a rede e o monitor",
+  "O Zero manda um programa que junta moedas; monte máquinas na garagem",
+  "Consertos e sucata nova todo dia, e a cama passa o dia",
+  "Sete conhecimentos novos na árvore"
  ]
 }
