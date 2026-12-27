@@ -1,13 +1,11 @@
 {
- "versao": "0.7.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.7.0.apk",
- "bytes": 67740869,
- "sha256": "7e284417b661b6d5993f6fc40248d5d850eb5a461a21be228ce3de6fee815594",
+ "versao": "0.7.1",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.7.1.apk",
+ "bytes": 67736773,
+ "sha256": "7f83fb2ce668ef8de0cc0bb9053d80c5d951d9df44ec4e24cb58c931446c65da",
  "novidades": [
-  "Missão final da fase 1: Corvo",
-  "Música em cada lugar e sons no jogo inteiro",
-  "Tela inicial nova e ícone novo",
-  "Abertura da história e tela de fim da fase",
-  "Volume da música e dos efeitos nas Configurações"
+  "O celular do Téo agora é um smartphone de tela touch",
+  "Tela de início com aplicativos, hora e o próximo passo da história",
+  "Listas que rolam com o dedo, conversa em balão e mapa colorido"
  ]
 }
