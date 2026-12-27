@@ -1,11 +1,13 @@
 {
- "versao": "0.14.1",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.14.1.apk",
- "bytes": 69637513,
- "sha256": "d94e5e5b6837066fbb9cc5f87a0b84d1f03edb8bded649cd2fc22c44d0bd9cae",
+ "versao": "0.14.2",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.14.2.apk",
+ "bytes": 69738104,
+ "sha256": "cf4062ed9f4cf5c919b24fccb3a1fefc1610b550b8ebd5580f75eeaddf605c08",
  "novidades": [
-  "Cartazes, janela, mesa e móveis não aparecem mais por cima do Téo",
-  "Colisão do tamanho certo em cada móvel e pessoa",
-  "Porta mais alta que o Téo e árvores no lugar do tronco"
+  "Montar o PC: cada peça aparece encaixada do jeito certo, e no fim a placa vai para dentro do gabinete",
+  "Cabos da Dona Cida: os plugues entram retos e o fio cai por trás do PC",
+  "PC da Renata: a poeira fica só dentro do gabinete aberto",
+  "Desmontar: parafusos no lugar certo em todos os aparelhos",
+  "O Téo dá a volta quando alguém para na frente dele"
  ]
 }
