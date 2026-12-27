@@ -1,12 +1,11 @@
 {
- "versao": "0.14.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.14.0.apk",
- "bytes": 69629321,
- "sha256": "fd5eee6dd3ddcd0001402968819362a273e8cb9aafa8a2631e989cdc4f8a5571",
+ "versao": "0.14.1",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.14.1.apk",
+ "bytes": 69637513,
+ "sha256": "d94e5e5b6837066fbb9cc5f87a0b84d1f03edb8bded649cd2fc22c44d0bd9cae",
  "novidades": [
-  "Téo anda e corre de corpo inteiro, vira a cabeça e tem costas de verdade",
-  "As pessoas mexem a boca nas conversas, com rostos novos",
-  "Porta, TV, rádio e teclado consertados, e 20 móveis novos na loja",
-  "Rua com Kombi, ipê e palmeira; montar o PC e as logos com desenho novo"
+  "Cartazes, janela, mesa e móveis não aparecem mais por cima do Téo",
+  "Colisão do tamanho certo em cada móvel e pessoa",
+  "Porta mais alta que o Téo e árvores no lugar do tronco"
  ]
 }
