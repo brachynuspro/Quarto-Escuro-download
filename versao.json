@@ -1,12 +1,12 @@
 {
- "versao": "0.9.2",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.9.2.apk",
+ "versao": "0.9.3",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.9.3.apk",
  "bytes": 78706063,
- "sha256": "862912ece05657eac76bfbd2cb42706cd1a54542b5f1b0f4ae0821e1355ac184",
+ "sha256": "e14d8fc74cc9fd701b09670e6f86f6ab8ea7dcd4a0056aa16dfb0ebdc3016be0",
  "novidades": [
-  "O Corvo fala direto com você, e só sai se você balançar o aparelho",
-  "O jogo sente a sua bateria, o volume e quando você vira ou sacode o celular",
-  "A mãe do Téo sabe as datas do seu mundo, como Natal e Ano Novo",
-  "O Zero pede uma fuga que acontece fora do jogo"
+  "Loja do Tonho corrigida: o texto não fica mais em cima dos botões",
+  "Quatro anotações voltaram para o Caderno, de onde nunca deviam ter saído",
+  "Os avisos não cobrem mais botões e textos no painel",
+  "Todas as telas revisadas para celulares altos"
  ]
 }
