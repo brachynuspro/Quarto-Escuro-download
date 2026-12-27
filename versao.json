@@ -1,0 +1,12 @@
+{
+ "versao": "0.3.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.3.0.apk",
+ "bytes": 60293705,
+ "sha256": "26402951a46436db41645aea676e0ca69a724515d455fea6abdb27b6d5f56585",
+ "novidades": [
+  "Menu inicial, com jogos salvos e configurações",
+  "Salvamento automático e 3 espaços para salvar",
+  "Missões, XP e níveis",
+  "Árvore de conhecimentos, com os 4 primeiros já funcionando"
+ ]
+}
