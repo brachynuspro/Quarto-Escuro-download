@@ -1,12 +1,12 @@
 {
- "versao": "0.12.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.12.0.apk",
- "bytes": 80516111,
- "sha256": "787be189c8b209dcb9babe75dd0b1468e98f7f76211da58797975b499f1ad193",
+ "versao": "0.13.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.13.0.apk",
+ "bytes": 65188406,
+ "sha256": "52d256115577318d9cc6df93bc27a43cafd4ac074cb132b291974ea355c672ef",
  "novidades": [
-  "O Corvo pergunta seu apelido de hacker: 12 nomes, cada um com a sua logo",
-  "Invasões ao PC: defenda no CMD antes que levem suas moedas",
-  "As peças gastam: troque na oficina da garagem",
-  "3 máquinas novas de mineração"
+  "Arte nova no jogo inteiro: casa, rua, Centro, lojas e personagens redesenhados",
+  "Capa do menu e ícone novos, com a janela do Téo à noite",
+  "Retratos novos nas conversas e peças novas nas lojas",
+  "Aplicativo menor para baixar"
  ]
 }
