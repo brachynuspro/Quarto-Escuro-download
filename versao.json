@@ -1,11 +1,11 @@
 {
- "versao": "0.7.1",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.7.1.apk",
- "bytes": 67736773,
- "sha256": "7f83fb2ce668ef8de0cc0bb9053d80c5d951d9df44ec4e24cb58c931446c65da",
+ "versao": "0.7.2",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.7.2.apk",
+ "bytes": 68677717,
+ "sha256": "698a0efa0ffc00daa887344150e4a435bb7aca4b4cb50f64fbe1e780a872dd1e",
  "novidades": [
-  "O celular do Téo agora é um smartphone de tela touch",
-  "Tela de início com aplicativos, hora e o próximo passo da história",
-  "Listas que rolam com o dedo, conversa em balão e mapa colorido"
+  "Efeitos sonoros mais altos e mais de 30 sons novos: passos, celular, loja, objetos e o fundo de cada lugar",
+  "Símbolo no botão quando sai versão nova",
+  "O celular do Téo avisa da atualização e leva até ela"
  ]
 }
