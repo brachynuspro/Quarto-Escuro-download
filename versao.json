@@ -1,12 +1,14 @@
 {
- "versao": "0.5.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.5.0.apk",
- "bytes": 78526189,
- "sha256": "8d7cd63fa5e9bf89b9f4f2897a38529ced105d495b0114b4d6c9830e7022ab8b",
+ "versao": "0.6.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.6.0.apk",
+ "bytes": 66220711,
+ "sha256": "e74823c37d73262bd06ee1fb00eb437900e9b252a634e6e6f9d13b56222be2a2",
  "novidades": [
-  "Saia de casa: a Rua das Acácias abriu, com quatro casas e uma praça.",
-  "Seis vizinhos e um cachorro para conhecer.",
-  "Três consertos pagos: ligar cabos, limpar poeira e descobrir uma senha.",
-  "Dez objetos para desmontar no dia do cata-treco."
+  "Celular de teclas com mensagens, mapa, mochila e caderno",
+  "Missão nova: O dinheiro sumiu",
+  "Ponto de ônibus na rua e visita ao Banco Aurora",
+  "Conta no banco com depósito, saque e extrato",
+  "Tonho compra sua sucata e vende coisas para o quarto",
+  "Aplicativo mais leve"
  ]
 }
