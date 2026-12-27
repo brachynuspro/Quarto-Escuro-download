@@ -1,12 +1,12 @@
 {
- "versao": "0.11.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.11.0.apk",
- "bytes": 80390566,
- "sha256": "0d3dedf4dda6db418c85d7fd38ecbdead52d860dc1f8bdd9f4d0a7b71ea0c344",
+ "versao": "0.12.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.12.0.apk",
+ "bytes": 80516111,
+ "sha256": "787be189c8b209dcb9babe75dd0b1468e98f7f76211da58797975b499f1ad193",
  "novidades": [
-  "Visual novo no jogo inteiro: salas de canto, personagens e móveis redesenhados",
-  "Jogue em pé ou deitado: a tela gira junto com o celular",
-  "Modo Arrumar: mova, gire, pinte e compre móveis para a casa",
-  "Toque no chão para andar e no objeto para usar; filtro de TV antiga nas configurações"
+  "O Corvo pergunta seu apelido de hacker: 12 nomes, cada um com a sua logo",
+  "Invasões ao PC: defenda no CMD antes que levem suas moedas",
+  "As peças gastam: troque na oficina da garagem",
+  "3 máquinas novas de mineração"
  ]
 }
