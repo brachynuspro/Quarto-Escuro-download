@@ -1,13 +1,12 @@
 {
- "versao": "0.9.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.9.0.apk",
- "bytes": 78676815,
- "sha256": "bc870cf9926e7a99e5a4d007135ae30dcad967f477265db0b9beba25920f2ced",
+ "versao": "0.9.1",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.9.1.apk",
+ "bytes": 78689314,
+ "sha256": "724f69b93fdea2346fbd541811683a637650ae5e6c1cb8f8d072af0b2e914c04",
  "novidades": [
-  "Fase 2: a lan house do Guto abriu no Centro",
-  "Quatro missões novas: Rede caída, Isca, Processo estranho e Alguém chamado Zero",
-  "Centro da cidade com praça, banco, loja de roupas e banca de jornal",
-  "Comandos novos no CMD: ipconfig, ping, copy, taskkill e del",
-  "Cinco pessoas novas, cinco conhecimentos novos e trabalho de rede todo dia"
+  "O jogo agora percebe você: a hora aí fora, o tempo sem jogar e quando você sai",
+  "O Téo, a mãe, o Zero e o Corvo falam com quem está do outro lado da tela",
+  "Um arquivo só para você, escondido no PC do Téo",
+  "Fase 2: Centro, lan house do Guto e quatro missões novas"
  ]
 }
