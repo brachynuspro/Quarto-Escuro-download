@@ -1,13 +1,12 @@
 {
- "versao": "0.4.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.4.0.apk",
- "bytes": 65604473,
- "sha256": "4bb4f603c683a2c0de140a89e2bae3f6e090810dba9123f65c06708deb0ce4cf",
+ "versao": "0.5.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.5.0.apk",
+ "bytes": 78526189,
+ "sha256": "8d7cd63fa5e9bf89b9f4f2897a38529ced105d495b0114b4d6c9830e7022ab8b",
  "novidades": [
-  "Sala, cozinha e garagem, com a mãe, o pai e o gato se mexendo",
-  "Missão Tela azul: ache as peças e monte seu próprio PC",
-  "Chave de fenda e 7 sucatas para desmontar",
-  "Mochila com ferramentas, peças e materiais",
-  "Jogo mais leve na hora de desenhar os botões"
+  "Saia de casa: a Rua das Acácias abriu, com quatro casas e uma praça.",
+  "Seis vizinhos e um cachorro para conhecer.",
+  "Três consertos pagos: ligar cabos, limpar poeira e descobrir uma senha.",
+  "Dez objetos para desmontar no dia do cata-treco."
  ]
 }
