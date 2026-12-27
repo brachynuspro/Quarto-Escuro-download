@@ -1,13 +1,13 @@
 {
- "versao": "0.8.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.8.0.apk",
- "bytes": 76655803,
- "sha256": "368cbd4ada17aea7287daf45797ed1a8442056e292e3355f7f8656b649841824",
+ "versao": "0.9.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.9.0.apk",
+ "bytes": 78676815,
+ "sha256": "bc870cf9926e7a99e5a4d007135ae30dcad967f477265db0b9beba25920f2ced",
  "novidades": [
-  "Sete roupas para o Téo, com troca na aba Roupas",
-  "Loja da internet: melhore o processador, a memória, o HD, a rede e o monitor",
-  "O Zero manda um programa que junta moedas; monte máquinas na garagem",
-  "Consertos e sucata nova todo dia, e a cama passa o dia",
-  "Sete conhecimentos novos na árvore"
+  "Fase 2: a lan house do Guto abriu no Centro",
+  "Quatro missões novas: Rede caída, Isca, Processo estranho e Alguém chamado Zero",
+  "Centro da cidade com praça, banco, loja de roupas e banca de jornal",
+  "Comandos novos no CMD: ipconfig, ping, copy, taskkill e del",
+  "Cinco pessoas novas, cinco conhecimentos novos e trabalho de rede todo dia"
  ]
 }
