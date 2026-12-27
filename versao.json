@@ -1,14 +1,13 @@
 {
- "versao": "0.6.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.6.0.apk",
- "bytes": 66220711,
- "sha256": "e74823c37d73262bd06ee1fb00eb437900e9b252a634e6e6f9d13b56222be2a2",
+ "versao": "0.7.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.7.0.apk",
+ "bytes": 67740869,
+ "sha256": "7e284417b661b6d5993f6fc40248d5d850eb5a461a21be228ce3de6fee815594",
  "novidades": [
-  "Celular de teclas com mensagens, mapa, mochila e caderno",
-  "Missão nova: O dinheiro sumiu",
-  "Ponto de ônibus na rua e visita ao Banco Aurora",
-  "Conta no banco com depósito, saque e extrato",
-  "Tonho compra sua sucata e vende coisas para o quarto",
-  "Aplicativo mais leve"
+  "Missão final da fase 1: Corvo",
+  "Música em cada lugar e sons no jogo inteiro",
+  "Tela inicial nova e ícone novo",
+  "Abertura da história e tela de fim da fase",
+  "Volume da música e dos efeitos nas Configurações"
  ]
 }
