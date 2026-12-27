@@ -1,13 +1,13 @@
 {
- "versao": "0.14.2",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.14.2.apk",
- "bytes": 69738104,
- "sha256": "cf4062ed9f4cf5c919b24fccb3a1fefc1610b550b8ebd5580f75eeaddf605c08",
+ "versao": "0.15.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.15.0.apk",
+ "bytes": 69810801,
+ "sha256": "c063783ba8f7122afdb08ce567e4c1982e0a57e2f892536c19d2da2ad52146a8",
  "novidades": [
-  "Montar o PC: cada peça aparece encaixada do jeito certo, e no fim a placa vai para dentro do gabinete",
-  "Cabos da Dona Cida: os plugues entram retos e o fio cai por trás do PC",
-  "PC da Renata: a poeira fica só dentro do gabinete aberto",
-  "Desmontar: parafusos no lugar certo em todos os aparelhos",
-  "O Téo dá a volta quando alguém para na frente dele"
+  "Relógio e calendário do jogo, com dia, noite e compromissos",
+  "Barras de sono, fome e sede: durma, coma e beba",
+  "Geladeira, filtro, padaria, carrinho de lanche e farmácia 24 horas",
+  "Desmaiou? Hospital, R$ 150",
+  "O celular vibra e toca até você abrir"
  ]
 }
