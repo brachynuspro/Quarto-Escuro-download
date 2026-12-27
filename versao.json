@@ -1,12 +1,12 @@
 {
- "versao": "0.10.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.10.0.apk",
- "bytes": 79830704,
- "sha256": "18ead853f4dcfffd0c91bf6e0401ab991d9ccff30b62c3a441a022b1ae320a49",
+ "versao": "0.11.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.11.0.apk",
+ "bytes": 80390566,
+ "sha256": "0d3dedf4dda6db418c85d7fd38ecbdead52d860dc1f8bdd9f4d0a7b71ea0c344",
  "novidades": [
-  "Fase 3: a faculdade, o Laboratório 3, a Bia, a professora Helena e o Seu Ivo",
-  "Quatro missões novas: arrumar a rede, seguir o pacote, ouvir as vítimas e montar um programa",
-  "Comandos novos no CMD: netstat, nslookup e tracert",
-  "Mais surpresas entre o jogo e o seu mundo"
+  "Visual novo no jogo inteiro: salas de canto, personagens e móveis redesenhados",
+  "Jogue em pé ou deitado: a tela gira junto com o celular",
+  "Modo Arrumar: mova, gire, pinte e compre móveis para a casa",
+  "Toque no chão para andar e no objeto para usar; filtro de TV antiga nas configurações"
  ]
 }
