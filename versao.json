@@ -1,12 +1,12 @@
 {
- "versao": "0.9.1",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.9.1.apk",
- "bytes": 78689314,
- "sha256": "724f69b93fdea2346fbd541811683a637650ae5e6c1cb8f8d072af0b2e914c04",
+ "versao": "0.9.2",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.9.2.apk",
+ "bytes": 78706063,
+ "sha256": "862912ece05657eac76bfbd2cb42706cd1a54542b5f1b0f4ae0821e1355ac184",
  "novidades": [
-  "O jogo agora percebe você: a hora aí fora, o tempo sem jogar e quando você sai",
-  "O Téo, a mãe, o Zero e o Corvo falam com quem está do outro lado da tela",
-  "Um arquivo só para você, escondido no PC do Téo",
-  "Fase 2: Centro, lan house do Guto e quatro missões novas"
+  "O Corvo fala direto com você, e só sai se você balançar o aparelho",
+  "O jogo sente a sua bateria, o volume e quando você vira ou sacode o celular",
+  "A mãe do Téo sabe as datas do seu mundo, como Natal e Ano Novo",
+  "O Zero pede uma fuga que acontece fora do jogo"
  ]
 }
