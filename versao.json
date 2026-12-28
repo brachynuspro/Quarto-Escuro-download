@@ -1,12 +1,14 @@
 {
- "versao": "0.17.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.17.0.apk",
- "bytes": 73735479,
- "sha256": "03482f15c713942fa4c1289ee5db6fcdd9a2abdc7dde8ad962b0c37807cc4079",
+ "versao": "0.18.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.18.0.apk",
+ "bytes": 76718653,
+ "sha256": "92c21e090cd1caeea84376b088c779e231f3d191ce7093aa6d2d6c5f4404869f",
  "novidades": [
-  "Loja Roda Livre no Centro: skates e bicicletas, com o Nando",
-  "Ande de skate e de bike pela cidade e faça manobras",
-  "Entre os bairros agora tem o caminho: 20 segundos pedalando ou 5 de ônibus, a R$ 10",
-  "O jogo fica sempre em pé"
+  "A casa ganhou vida: mãe, pai e gato têm rotina própria, e os pais ganharam um quarto",
+  "Tudo que acende agora brilha, e o ventilador gira quando está ligado",
+  "A moeda agora é a Hashcoin: as notícias fazem o preço subir e cair",
+  "O Téo leva a mochila nas costas, e a roupa dele aparece também no skate e na bike",
+  "Manobras corrigidas para todos os lados, e Roda Livre arrumada",
+  "Nome novo na tela inicial: QU4RTO ESCUR0_"
  ]
 }
