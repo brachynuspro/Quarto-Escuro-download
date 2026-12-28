@@ -1,12 +1,12 @@
 {
- "versao": "0.16.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.16.0.apk",
- "bytes": 71050273,
- "sha256": "d06cefbf8ff4d3d7c3e6497e55bdf21a10f3a7a5f4a27c8080f5f064ccc99f61",
+ "versao": "0.17.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.17.0.apk",
+ "bytes": 73735479,
+ "sha256": "03482f15c713942fa4c1289ee5db6fcdd9a2abdc7dde8ad962b0c37807cc4079",
  "novidades": [
-  "Conversas por SMS: o celular guarda o histórico de cada pessoa e você escolhe entre três respostas",
-  "Praça do Centro cercada de prédios de ponta a ponta, com mais bancos, mesas e postes",
-  "Ponto de ônibus redesenhado, sem serrilhado",
-  "Prédios do fundo sem placas repetidas"
+  "Loja Roda Livre no Centro: skates e bicicletas, com o Nando",
+  "Ande de skate e de bike pela cidade e faça manobras",
+  "Entre os bairros agora tem o caminho: 20 segundos pedalando ou 5 de ônibus, a R$ 10",
+  "O jogo fica sempre em pé"
  ]
 }
