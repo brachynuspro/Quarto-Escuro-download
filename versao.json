@@ -1,12 +1,12 @@
 {
- "versao": "0.20.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.20.0.apk",
- "bytes": 85478987,
- "sha256": "efdfe8a8d1b3d172f6a787b06d24cc2dd4292768f0b9fce8bd340ca7954e7165",
+ "versao": "0.21.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.21.0.apk",
+ "bytes": 93296025,
+ "sha256": "4cd27ec8a09a83c27e1d0522daf91d7cf516bb1e533339da23f480441d0d42e6",
  "novidades": [
-  "Cartão de crédito no Banco Aurora, com fatura, limite, mínimo e juros",
-  "Investimentos: CDB e Fundo de Tecnologia",
-  "Itens pela cidade que abrem a história: alicate, disquete, pen drive e segredos da família",
-  "Missão nova: Greve de ônibus, só de skate ou bike"
+  "Aulas de elétrica com o pai, aos sábados na garagem",
+  "Skate e BMX com remada, pedalada, embalo e freio de verdade",
+  "Manobras novas: ollie, kickflip, pop shove-it, manual, bunny hop e 360",
+  "Ônibus novo, com rodas que giram"
  ]
 }

@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.20.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.20.0.apk)
+### [Baixar a versão 0.21.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.21.0.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -72,6 +72,14 @@ Algumas missões pedem coisas que não estão à venda: um alicate de rede, um d
 <tr><td align="center" width="33%"><img src="imagens/buscar.jpg" alt="Pedir ajuda"><br><b>Pedir ajuda</b><br><sub>Cada pessoa sabe de alguma coisa</sub></td><td align="center" width="33%"><img src="imagens/mochila.jpg" alt="A mochila"><br><b>A mochila</b><br><sub>O que você achou fica guardado</sub></td><td align="center" width="33%"><img src="imagens/entrega.jpg" alt="Contra o relógio"><br><b>Contra o relógio</b><br><sub>Sem ônibus, vai sobre rodas</sub></td></tr>
 </table>
 
+### Aprender elétrica com o pai
+
+Aos sábados, o Seu Nélson ensina o Téo na garagem: cor dos fios, interruptor, conta dos watts e disjuntor, com puzzles que seguem as regras de uma instalação de verdade.
+
+### Andar de skate e bike
+
+Reme, pedale e solte manobras pela rua: ollie, kickflip, bunny hop, 360 e outras, cada uma com o movimento certo.
+
 ### Crescer do seu jeito
 
 - **Árvore de conhecimentos:** seis áreas para estudar, de Hardware a Segurança.
@@ -109,7 +117,7 @@ O jogo tem relógio e calendário próprios. O Téo sente sono, fome e sede, o c
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.20.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.20.0.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.21.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.21.0.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
 3. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 
