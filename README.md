@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.23.1 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.1.apk)
+### [Baixar a versão 0.23.2 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.2.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -84,7 +84,7 @@ Aos sábados, o Seu Nélson ensina o Téo na garagem: cor dos fios, interruptor,
 
 ### Andar de skate e bike
 
-No começo o Téo mal para em pé, e tombo feio acaba no hospital. As aulas com o Nando, na pista da praça e com hora marcada, ensinam a não cair e a soltar as manobras: ollie, kickflip, bunny hop, 360 e outras, cada uma com o movimento certo.
+No começo o Téo mal para em pé, e tombo feio acaba no hospital. Quando ele balança, aparece uma barra de equilíbrio: use as duas setas para manter a bolinha no centro. As aulas com o Nando, na pista da praça e com hora marcada, ensinam a não cair e a soltar as manobras: ollie, kickflip, bunny hop, 360 e outras, cada uma com o movimento certo.
 
 ### Crescer do seu jeito
 
@@ -125,9 +125,9 @@ Para salvar, é como em 2008: com um disquete, em um computador. O Guto, da lan 
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.23.1](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.1.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.23.2](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.2.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
-3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.1-32.apk).
+3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.2-32.apk).
 4. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 
 ## Bom saber

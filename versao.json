@@ -1,16 +1,15 @@
 {
- "versao": "0.23.1",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.1.apk",
- "bytes": 92704901,
- "sha256": "56c8057a2648121b6baf8e0c73792ccd43fe5c8e7e76f6f7eabb19139fe9bbf0",
+ "versao": "0.23.2",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.2.apk",
+ "bytes": 92713266,
+ "sha256": "01d503b86a7f1edce2e156604e49ac444b4e845aa19685df1abf44909436d216",
  "arm32": {
-  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.1-32.apk",
-  "bytes": 95637641,
-  "sha256": "01dd9c89330294b30c7bcada4dd02dd1be7b17a879a861c86fbd6b0949946991"
+  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.2-32.apk",
+  "bytes": 95646006,
+  "sha256": "c61132c06566a5795d36b836806e6ec15b5c71259aff46a3febbec3d8b9f8641"
  },
  "novidades": [
-  "O Guto agora entrega o disquete de salvar: fale com ele na lan house",
-  "Serviços pagos não aparecem mais todo dia: de 2 a 3 pessoas pedem por semana, em dias sorteados",
-  "Quem precisa de você manda mensagem no celular, e o pedido vale só naquele dia"
+  "Equilíbrio estilo Tony Hawk: use as duas setas para manter a bolinha no centro da barra e não cair do skate nem da bike",
+  "Os toques na tela agora funcionam no caminho entre os bairros: dá para se equilibrar e fazer manobras"
  ]
 }
