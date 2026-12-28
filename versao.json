@@ -1,14 +1,12 @@
 {
- "versao": "0.18.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.18.0.apk",
- "bytes": 76718653,
- "sha256": "92c21e090cd1caeea84376b088c779e231f3d191ce7093aa6d2d6c5f4404869f",
+ "versao": "0.19.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.19.0.apk",
+ "bytes": 85422867,
+ "sha256": "9e0efa27abfd2bc9c497b74cbadd0ab0167ffe3ee44b8f735fbc90d3e208a656",
  "novidades": [
-  "A casa ganhou vida: mãe, pai e gato têm rotina própria, e os pais ganharam um quarto",
-  "Tudo que acende agora brilha, e o ventilador gira quando está ligado",
-  "A moeda agora é a Hashcoin: as notícias fazem o preço subir e cair",
-  "O Téo leva a mochila nas costas, e a roupa dele aparece também no skate e na bike",
-  "Manobras corrigidas para todos os lados, e Roda Livre arrumada",
-  "Nome novo na tela inicial: QU4RTO ESCUR0_"
+  "O computador agora abre deitado, com janelas, ícones e barra de tarefas",
+  "Papéis de parede novos na Aurora Compras",
+  "Tela de Habilidades: seis habilidades que crescem com o uso, com a árvore e com a roupa",
+  "O Banco Aurora também abre no computador"
  ]
 }
