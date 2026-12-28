@@ -1,17 +1,16 @@
 {
- "versao": "0.23.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.0.apk",
- "bytes": 92700654,
- "sha256": "b88963d487fbc2c60a913b4be0bf9b76b54e734afbfa639c22f71d28311a6e50",
+ "versao": "0.23.1",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.1.apk",
+ "bytes": 92704901,
+ "sha256": "56c8057a2648121b6baf8e0c73792ccd43fe5c8e7e76f6f7eabb19139fe9bbf0",
  "arm32": {
-  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.0-32.apk",
-  "bytes": 95633394,
-  "sha256": "0cc528311689c44d4683d77918e32a9780e7cdb491d3a0d9b3c259c64d150010"
+  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.1-32.apk",
+  "bytes": 95637641,
+  "sha256": "01dd9c89330294b30c7bcada4dd02dd1be7b17a879a861c86fbd6b0949946991"
  },
  "novidades": [
-  "Escolha quem vai jogar: Téo ou Cléo, com roupas e jeito de andar próprios",
-  "Braços e pernas não se separam mais do corpo ao andar",
-  "Agora dá para excluir jogos salvos",
-  "A mãe, a Dona Cida e outros vizinhos andam melhor"
+  "O Guto agora entrega o disquete de salvar: fale com ele na lan house",
+  "Serviços pagos não aparecem mais todo dia: de 2 a 3 pessoas pedem por semana, em dias sorteados",
+  "Quem precisa de você manda mensagem no celular, e o pedido vale só naquele dia"
  ]
 }
