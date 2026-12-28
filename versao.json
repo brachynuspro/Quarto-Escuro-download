@@ -1,15 +1,15 @@
 {
- "versao": "0.23.2",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.2.apk",
- "bytes": 92713266,
- "sha256": "01d503b86a7f1edce2e156604e49ac444b4e845aa19685df1abf44909436d216",
+ "versao": "0.23.3",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.3.apk",
+ "bytes": 93589810,
+ "sha256": "49951b299636e0cb70d520b9e91c87cf7585f9b8e9b5d4c61f591e3b89326467",
  "arm32": {
-  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.2-32.apk",
-  "bytes": 95646006,
-  "sha256": "c61132c06566a5795d36b836806e6ec15b5c71259aff46a3febbec3d8b9f8641"
+  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.3-32.apk",
+  "bytes": 96522550,
+  "sha256": "848fa6fd533ce7b539599af67c2ac2b64912444fd3069b836f61915e6d833f50"
  },
  "novidades": [
-  "Equilíbrio estilo Tony Hawk: use as duas setas para manter a bolinha no centro da barra e não cair do skate nem da bike",
-  "Os toques na tela agora funcionam no caminho entre os bairros: dá para se equilibrar e fazer manobras"
+  "Cléo com desenhos novos nas 7 roupas: andando, correndo, no skate, na bike e nas conversas",
+  "Téo e Cléo andam e correm de um jeito mais natural, com os pés apontados para onde vão"
  ]
 }
