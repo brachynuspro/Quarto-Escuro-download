@@ -1,15 +1,12 @@
 {
- "versao": "0.15.1",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.15.1.apk",
- "bytes": 70925958,
- "sha256": "96522a60d3696523c5eceaf9d0b6796e396ad7e026dff5dd07d952fda316ed43",
+ "versao": "0.16.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.16.0.apk",
+ "bytes": 71050273,
+ "sha256": "d06cefbf8ff4d3d7c3e6497e55bdf21a10f3a7a5f4a27c8080f5f064ccc99f61",
  "novidades": [
-  "As roupas não deformam mais ao andar",
-  "Praça liberada, telhados e calçadas consertados, e a faculdade agora tem prédio",
-  "Mapa do celular novo, com os desenhos da cidade",
-  "O recado do Zero é sorteado: 14 frases e uma chave que sempre muda",
-  "Textos do jogo revisados, com gírias de dev",
-  "O Guto vende lanche, e o relógio mostra sol, nuvem ou lua",
-  "Pai e vigia com o mesmo rosto na foto e no corpo"
+  "Conversas por SMS: o celular guarda o histórico de cada pessoa e você escolhe entre três respostas",
+  "Praça do Centro cercada de prédios de ponta a ponta, com mais bancos, mesas e postes",
+  "Ponto de ônibus redesenhado, sem serrilhado",
+  "Prédios do fundo sem placas repetidas"
  ]
 }
