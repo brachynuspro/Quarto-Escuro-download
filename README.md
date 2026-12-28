@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.21.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.21.0.apk)
+### [Baixar a versão 0.22.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.22.0.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -78,12 +78,12 @@ Aos sábados, o Seu Nélson ensina o Téo na garagem: cor dos fios, interruptor,
 
 ### Andar de skate e bike
 
-Reme, pedale e solte manobras pela rua: ollie, kickflip, bunny hop, 360 e outras, cada uma com o movimento certo.
+No começo o Téo mal para em pé, e tombo feio acaba no hospital. As aulas com o Nando, na pista da praça e com hora marcada, ensinam a não cair e a soltar as manobras: ollie, kickflip, bunny hop, 360 e outras, cada uma com o movimento certo.
 
 ### Crescer do seu jeito
 
 - **Árvore de conhecimentos:** seis áreas para estudar, de Hardware a Segurança.
-- **Habilidades:** quem conserta muito fica bom em consertar. Cada uma cresce com o uso, e a roupa certa ajuda.
+- **Habilidades:** quem conserta muito fica bom em consertar. Cada uma cresce com o uso, e a roupa certa ajuda. A troca é no guarda-roupa do quarto.
 - **Nome de guerra:** em certo ponto da história, você escolhe um entre 12 apelidos, cada um com o seu símbolo.
 
 <table>
@@ -92,7 +92,7 @@ Reme, pedale e solte manobras pela rua: ollie, kickflip, bunny hop, 360 e outras
 
 ### Ganhar dinheiro
 
-Faça consertos, trabalhe na lan house, venda sucata ou monte máquinas na garagem para juntar **Hashcoin**, a moeda digital do jogo. O preço sobe e cai conforme as notícias, e a conta de luz chega todo dia. Tudo é simulado: o jogo não usa o seu aparelho para minerar nada.
+Faça consertos, trabalhe na lan house, venda sucata ou monte máquinas na garagem para juntar **Hashcoin**, a moeda digital do jogo. O preço sobe e cai conforme as notícias, e a conta de luz chega todo dia. Dá para escolher um preço e deixar a venda no automático, com o dinheiro caindo na conta do banco. Tudo é simulado: o jogo não usa o seu aparelho para minerar nada.
 
 <table><tr><td width="50%"><img src="imagens/hashcoin.jpg" alt="O programa do Hashcoin com o preço de cada dia"></td><td width="50%"><img src="imagens/papeis-de-parede.jpg" alt="Papéis de parede na loja da internet"></td></tr></table>
 
@@ -104,7 +104,9 @@ O Banco Aurora tem conta, **cartão de crédito** e investimentos. O cartão com
 
 ### Viver o dia a dia
 
-O jogo tem relógio e calendário próprios. O Téo sente sono, fome e sede, o comércio abre e fecha, a noite cai e o celular toca com mensagens que você pode responder.
+O jogo tem relógio e calendário próprios. O Téo sente sono, fome e sede, o comércio abre e fecha, a noite cai e o celular toca com mensagens que você pode responder e lembretes do que está marcado.
+
+Para salvar, é como em 2008: com um disquete, em um computador. O Guto, da lan house, arruma o primeiro.
 
 <table>
 <tr><td align="center" width="33%"><img src="imagens/celular.jpg" alt="O celular"><br><b>O celular</b><br><sub>Mensagens, mapa, banco e compras</sub></td><td align="center" width="33%"><img src="imagens/calendario.jpg" alt="O calendário"><br><b>O calendário</b><br><sub>Março de 2008, dia após dia</sub></td><td align="center" width="33%"><img src="imagens/padaria.jpg" alt="Comer e beber"><br><b>Comer e beber</b><br><sub>Coxinha, água e o prato da mãe</sub></td></tr>
@@ -117,7 +119,7 @@ O jogo tem relógio e calendário próprios. O Téo sente sono, fome e sede, o c
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.21.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.21.0.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.22.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.22.0.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
 3. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 

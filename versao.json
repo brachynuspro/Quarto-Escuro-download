@@ -1,12 +1,14 @@
 {
- "versao": "0.21.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.21.0.apk",
- "bytes": 93296025,
- "sha256": "4cd27ec8a09a83c27e1d0522daf91d7cf516bb1e533339da23f480441d0d42e6",
+ "versao": "0.22.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.22.0.apk",
+ "bytes": 100114484,
+ "sha256": "cba0dfbc16fa133f01123492d503399d6b9ed290dc9cf91458c9e2923e0595b0",
  "novidades": [
-  "Aulas de elétrica com o pai, aos sábados na garagem",
-  "Skate e BMX com remada, pedalada, embalo e freio de verdade",
-  "Manobras novas: ollie, kickflip, pop shove-it, manual, bunny hop e 360",
-  "Ônibus novo, com rodas que giram"
+  "Pistas largas, 4 mochilas novas e o Téo andando como gente",
+  "Salvar agora é no computador, com o disquete da lan house",
+  "Tombos, vida e aulas de skate e bike com o Nando",
+  "Telas do PC refeitas e venda automática de Hashcoin",
+  "Trocar de roupa só no guarda-roupa do quarto ou ao comprar na loja",
+  "O celular lembra das aulas e dos compromissos"
  ]
 }
