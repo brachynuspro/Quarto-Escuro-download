@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.22.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.22.0.apk)
+### [Baixar a versão 0.23.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.0.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -24,11 +24,17 @@ Para descobrir quem foi, o Téo vai da garagem de casa até a lan house do Centr
 
 > Alguém nessa história também sabe que existe uma pessoa do lado de cá da tela.
 
+### Quem vai jogar?
+
+<p align="center"><img src="imagens/quem-vai-jogar.jpg" alt="A tela em que você escolhe entre o Téo e a Cléo" width="45%"></p>
+
+No Novo jogo, você escolhe entre o Téo e a Cléo. A história é a mesma, mas cada um tem as próprias roupas, o próprio jeito de andar e as próprias manobras de skate e bike.
+
 ### Quem você vai conhecer
 
 | | |
 |---|---|
-| **Téo** | Você. Curioso, meio sem grana e bom em consertar o que os outros jogam fora. |
+| **Téo ou Cléo** | Você. Curioso, meio sem grana e bom em consertar o que os outros jogam fora. |
 | **Dona Lúcia e Seu Nélson** | Os pais. Têm a própria rotina: cozinham, saem, cochilam no sofá e conversam com você. |
 | **Bia** | Colega da faculdade. Programa melhor que todo mundo e não acredita em coincidência. |
 | **Guto** | Dono da lan house. Tem serviço de rede e uma geladeira cheia de refrigerante. |
@@ -119,9 +125,10 @@ Para salvar, é como em 2008: com um disquete, em um computador. O Guto, da lan 
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.22.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.22.0.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.23.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.0.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
-3. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
+3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.0-32.apk).
+4. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 
 ## Bom saber
 
