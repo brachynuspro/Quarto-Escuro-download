@@ -1,12 +1,12 @@
 {
- "versao": "0.19.0",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.19.0.apk",
- "bytes": 85422867,
- "sha256": "9e0efa27abfd2bc9c497b74cbadd0ab0167ffe3ee44b8f735fbc90d3e208a656",
+ "versao": "0.20.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.20.0.apk",
+ "bytes": 85478987,
+ "sha256": "efdfe8a8d1b3d172f6a787b06d24cc2dd4292768f0b9fce8bd340ca7954e7165",
  "novidades": [
-  "O computador agora abre deitado, com janelas, ícones e barra de tarefas",
-  "Papéis de parede novos na Aurora Compras",
-  "Tela de Habilidades: seis habilidades que crescem com o uso, com a árvore e com a roupa",
-  "O Banco Aurora também abre no computador"
+  "Cartão de crédito no Banco Aurora, com fatura, limite, mínimo e juros",
+  "Investimentos: CDB e Fundo de Tecnologia",
+  "Itens pela cidade que abrem a história: alicate, disquete, pen drive e segredos da família",
+  "Missão nova: Greve de ônibus, só de skate ou bike"
  ]
 }

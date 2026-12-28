@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.19.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.19.0.apk)
+### [Baixar a versão 0.20.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.20.0.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -64,6 +64,14 @@ Desmonte sucata, monte PCs peça por peça, tire a poeira, descubra senhas esque
 <tr><td align="center" width="33%"><img src="imagens/montar-pc.jpg" alt="Montar o PC"><br><b>Montar o PC</b><br><sub>Cada peça no seu lugar</sub></td><td align="center" width="33%"><img src="imagens/desmontar.jpg" alt="Desmontar sucata"><br><b>Desmontar sucata</b><br><sub>Material para vender ou usar</sub></td><td align="center" width="33%"><img src="imagens/cabos.jpg" alt="Ligar a rede"><br><b>Ligar a rede</b><br><sub>Sem cruzar os cabos</sub></td></tr>
 </table>
 
+### Procurar pela cidade
+
+Algumas missões pedem coisas que não estão à venda: um alicate de rede, um disquete vazio, um pen drive esquecido. Converse com as pessoas, faça favores e olhe os cantos. Em um dia de greve de ônibus, só chega a tempo quem tem skate ou bike.
+
+<table>
+<tr><td align="center" width="33%"><img src="imagens/buscar.jpg" alt="Pedir ajuda"><br><b>Pedir ajuda</b><br><sub>Cada pessoa sabe de alguma coisa</sub></td><td align="center" width="33%"><img src="imagens/mochila.jpg" alt="A mochila"><br><b>A mochila</b><br><sub>O que você achou fica guardado</sub></td><td align="center" width="33%"><img src="imagens/entrega.jpg" alt="Contra o relógio"><br><b>Contra o relógio</b><br><sub>Sem ônibus, vai sobre rodas</sub></td></tr>
+</table>
+
 ### Crescer do seu jeito
 
 - **Árvore de conhecimentos:** seis áreas para estudar, de Hardware a Segurança.
@@ -80,6 +88,12 @@ Faça consertos, trabalhe na lan house, venda sucata ou monte máquinas na garag
 
 <table><tr><td width="50%"><img src="imagens/hashcoin.jpg" alt="O programa do Hashcoin com o preço de cada dia"></td><td width="50%"><img src="imagens/papeis-de-parede.jpg" alt="Papéis de parede na loja da internet"></td></tr></table>
 
+### Cuidar do dinheiro
+
+O Banco Aurora tem conta, **cartão de crédito** e investimentos. O cartão começa com R$ 150 de limite, que sobe para quem paga em dia e investe. Quem atrasa ou paga só o mínimo leva juros todo dia, como em um banco de verdade.
+
+<table><tr><td width="50%"><img src="imagens/cartao.jpg" alt="O cartão de crédito com a fatura e as últimas compras"></td><td width="50%"><img src="imagens/investir.jpg" alt="Os investimentos do Banco Aurora"></td></tr></table>
+
 ### Viver o dia a dia
 
 O jogo tem relógio e calendário próprios. O Téo sente sono, fome e sede, o comércio abre e fecha, a noite cai e o celular toca com mensagens que você pode responder.
@@ -90,14 +104,12 @@ O jogo tem relógio e calendário próprios. O Téo sente sono, fome e sede, o c
 
 ## O que vem por aí
 
-- Cartão de crédito com fatura, limite e juros, e investimentos no banco.
-- Itens espalhados pela cidade que abrem novos caminhos na história.
 - Uma casa própria, com uma sala só para as máquinas.
 - A chance de montar uma empresa de internet no bairro.
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.19.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.19.0.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.20.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.20.0.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
 3. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 
