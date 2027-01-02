@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.24.2 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.2.apk)
+### [Baixar a versão 0.25.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.25.0.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -80,7 +80,7 @@ Algumas missões pedem coisas que não estão à venda: um alicate de rede, um d
 
 ### Ver as câmeras da cidade
 
-Quatro câmeras de segurança gravaram o que aconteceu. Você volta a fita, acha a hora certa, congela a imagem e procura as pistas. Cuidado: relógio de câmera também erra. As horas e as pistas são sorteadas em cada jogo.
+Quatro câmeras de segurança gravaram o que aconteceu. Você volta a gravação, acha a hora certa, congela a imagem e procura as pistas. Cuidado: relógio de câmera também erra. As horas e as pistas são sorteadas em cada jogo.
 
 <table><tr><td width="50%"><img src="imagens/camera-banco.jpg" alt="A câmera do banco, de madrugada"></td><td width="50%"><img src="imagens/camera-padaria.jpg" alt="A câmera da padaria, de manhã"></td></tr></table>
 
@@ -88,7 +88,19 @@ Quatro câmeras de segurança gravaram o que aconteceu. Você volta a fita, acha
 
 Quem sabe de tudo cobra para falar, e a NexoNet não gosta de quem pergunta: ela corta a linha. Com uma antena velha no telhado, a internet volta, e os vizinhos podem assinar a conexão do Téo.
 
+Depois vem a empresa: você escolhe o nome, compra um rádio e atende até dez casas, a R$ 15 por dia cada uma. Para instalar ou consertar, gire a antena até o sinal passar de 90%, e não caia no reflexo dos prédios. Cada morador precisa de uma antena própria, e paga a instalação.
+
+### Receber pelo correio
+
+O que você compra no PC vem na Fiorino amarela, com dia e hora marcados. O entregador deixa os pacotes na calçada, e é só sair de casa para pegar.
+
+<p align="center"><img src="imagens/correio.jpg" width="50%" alt="A Fiorino amarela do correio na rua do Téo"></p>
+
 <p align="center"><img src="imagens/edson.jpg" width="50%" alt="Edson Prado, de boné e óculos escuros, na lan house"></p>
+
+### Descobrir quem gasta a luz da casa
+
+A conta dobrou, e o Seu Nélson só aceita mudar três coisas. Multiplique os watts pelas horas e ache as três que mais pesam. Depois, descubra por que o relógio roda com tudo desligado. Os números são sorteados em cada jogo.
 
 ### Aprender elétrica com o pai
 
@@ -137,9 +149,9 @@ Para salvar, é como em 2008: com um disquete, em um computador. O Guto, da lan 
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.24.2](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.2.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.25.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.25.0.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
-3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.2-32.apk).
+3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.25.0-32.apk).
 4. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 
 ## Bom saber
