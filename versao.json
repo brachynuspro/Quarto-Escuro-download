@@ -1,16 +1,16 @@
 {
- "versao": "0.23.4",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.4.apk",
- "bytes": 93614386,
- "sha256": "fa720fbad5a966ac8eec9868775019fe98ea737c5c561d6e45eb2cccb128b071",
+ "versao": "0.24.0",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0.apk",
+ "bytes": 93764763,
+ "sha256": "dc20a226d7077d6d15a5647ff0b4d7dcbb29c41a04b99564063f01c163770255",
  "arm32": {
-  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.4-32.apk",
-  "bytes": 96547126,
-  "sha256": "7280bf6aa457aa8d77509c0dda20c9c49f66bf7997ad2ab3e54abcd7772e35aa"
+  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0-32.apk",
+  "bytes": 96697503,
+  "sha256": "c7d47f8f663dc3e3511c77dd9690990295e1262c7397d753e4561b8c7fe8c037"
  },
  "novidades": [
-  "Cléo: as calças mantêm o desenho e o quadril não quebra mais andando e correndo",
-  "Cléo: as mangas acompanham o ombro sem degrau, em todas as roupas",
-  "Cléo: pescoço e cabeça no lugar certo quando ela anda de frente"
+  "Missão nova, Olhos da cidade: veja as fitas de quatro câmeras e ache o homem que roubou a sua rua",
+  "Uma câmera ao vivo no seu quarto: descubra onde ela está escondida",
+  "Horas, pistas e esconderijo sorteados em cada jogo"
  ]
 }

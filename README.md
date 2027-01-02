@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.23.4 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.4.apk)
+### [Baixar a versão 0.24.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -78,6 +78,12 @@ Algumas missões pedem coisas que não estão à venda: um alicate de rede, um d
 <tr><td align="center" width="33%"><img src="imagens/buscar.jpg" alt="Pedir ajuda"><br><b>Pedir ajuda</b><br><sub>Cada pessoa sabe de alguma coisa</sub></td><td align="center" width="33%"><img src="imagens/mochila.jpg" alt="A mochila"><br><b>A mochila</b><br><sub>O que você achou fica guardado</sub></td><td align="center" width="33%"><img src="imagens/entrega.jpg" alt="Contra o relógio"><br><b>Contra o relógio</b><br><sub>Sem ônibus, vai sobre rodas</sub></td></tr>
 </table>
 
+### Ver as câmeras da cidade
+
+Quatro câmeras de segurança gravaram o que aconteceu. Você volta a fita, acha a hora certa, congela a imagem e procura as pistas. Cuidado: relógio de câmera também erra. As horas e as pistas são sorteadas em cada jogo.
+
+<table><tr><td width="50%"><img src="imagens/camera-banco.jpg" alt="A câmera do banco, de madrugada"></td><td width="50%"><img src="imagens/camera-padaria.jpg" alt="A câmera da padaria, de manhã"></td></tr></table>
+
 ### Aprender elétrica com o pai
 
 Aos sábados, o Seu Nélson ensina o Téo na garagem: cor dos fios, interruptor, conta dos watts e disjuntor, com puzzles que seguem as regras de uma instalação de verdade.
@@ -125,9 +131,9 @@ Para salvar, é como em 2008: com um disquete, em um computador. O Guto, da lan 
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.23.4](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.4.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.24.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
-3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.4-32.apk).
+3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0-32.apk).
 4. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 
 ## Bom saber
