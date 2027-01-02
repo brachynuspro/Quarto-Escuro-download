@@ -6,7 +6,7 @@
 
 **Um bairro brasileiro em 2008, um computador velho e uma história que começa com um comando.**
 
-### [Baixar a versão 0.24.0 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0.apk)
+### [Baixar a versão 0.24.1 para Android](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.1.apk)
 
 Android 7 ou mais novo · Em português
 
@@ -131,9 +131,9 @@ Para salvar, é como em 2008: com um disquete, em um computador. O Guto, da lan 
 
 ## Como instalar
 
-1. Toque em [baixar a versão 0.24.0](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0.apk) e espere o download terminar.
+1. Toque em [baixar a versão 0.24.1](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.1.apk) e espere o download terminar.
 2. Abra o arquivo no celular. Se o Android perguntar, permita instalar apps desta fonte.
-3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.0-32.apk).
+3. Celular antigo, de 32 bits, que não aceitar esse arquivo: use [a versão de 32 bits](https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.1-32.apk).
 4. Pronto. O próprio jogo avisa quando sai uma versão nova, e ela entra por cima sem apagar o seu progresso.
 
 ## Bom saber
@@ -141,3 +141,7 @@ Para salvar, é como em 2008: com um disquete, em um computador. O Guto, da lan 
 - O jogo ainda está em desenvolvimento, e a história continua a cada versão.
 - É uma obra de ficção. As pessoas, as empresas e as ferramentas de invasão são inventadas, e nada aqui ensina a invadir sistemas de verdade.
 - Em alguns momentos, o jogo lê coisas simples do aparelho, como a hora e a bateria, para brincar com a história. Isso nunca sai do celular.
+
+## Licença
+
+Você pode baixar e jogar o Quarto Escuro no seu aparelho, para uso pessoal e sem custo. Copiar, redistribuir, vender, modificar ou usar a arte em outros projetos não é permitido sem autorização. O texto completo está em [LICENSE.txt](LICENSE.txt) e também vai dentro do APK.
