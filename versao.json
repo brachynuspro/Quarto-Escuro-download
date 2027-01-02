@@ -1,14 +1,16 @@
 {
- "versao": "0.24.1",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.1.apk",
- "bytes": 93764827,
- "sha256": "c09093453d398bd30ce1c4a505e4715be09051322f7f381590c5bbdbbbf0e383",
+ "versao": "0.24.2",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.2.apk",
+ "bytes": 93819682,
+ "sha256": "9759633f4e3a2db1e9250778bbeeb954b81349c7b08262c9e62bbadd61cf036e",
  "arm32": {
-  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.1-32.apk",
-  "bytes": 96697567,
-  "sha256": "a0c3fa80338e7a5ca2b961d48d8fd2b474a0d5d3b2978a39f0f58a98658451b2"
+  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.24.2-32.apk",
+  "bytes": 96756518,
+  "sha256": "65cb4b5a862e04912d6bdb1039722d59eb8d48750fbe0a3c65a07ab3512b8bef"
  },
  "novidades": [
-  "Licença de uso pessoal: você pode jogar, e a licença vai dentro do APK"
+  "Pista paga: o Edson Prado sabe quem mandou pôr a câmera no seu quarto, mas cobra para falar",
+  "Linha cortada: a NexoNet cancela a sua internet, e a mineração para até a linha voltar",
+  "Provedor caseiro: antena no telhado, e os vizinhos pagando todo mês pela conexão"
  ]
 }
