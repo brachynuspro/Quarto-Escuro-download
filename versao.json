@@ -1,15 +1,16 @@
 {
- "versao": "0.23.3",
- "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.3.apk",
- "bytes": 93589810,
- "sha256": "49951b299636e0cb70d520b9e91c87cf7585f9b8e9b5d4c61f591e3b89326467",
+ "versao": "0.23.4",
+ "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.4.apk",
+ "bytes": 93614386,
+ "sha256": "fa720fbad5a966ac8eec9868775019fe98ea737c5c561d6e45eb2cccb128b071",
  "arm32": {
-  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.3-32.apk",
-  "bytes": 96522550,
-  "sha256": "848fa6fd533ce7b539599af67c2ac2b64912444fd3069b836f61915e6d833f50"
+  "apk": "https://github.com/brachynuspro/Quarto-Escuro-download/raw/main/QuartoEscuro-0.23.4-32.apk",
+  "bytes": 96547126,
+  "sha256": "7280bf6aa457aa8d77509c0dda20c9c49f66bf7997ad2ab3e54abcd7772e35aa"
  },
  "novidades": [
-  "Cléo com desenhos novos nas 7 roupas: andando, correndo, no skate, na bike e nas conversas",
-  "Téo e Cléo andam e correm de um jeito mais natural, com os pés apontados para onde vão"
+  "Cléo: as calças mantêm o desenho e o quadril não quebra mais andando e correndo",
+  "Cléo: as mangas acompanham o ombro sem degrau, em todas as roupas",
+  "Cléo: pescoço e cabeça no lugar certo quando ela anda de frente"
  ]
 }
